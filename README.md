@@ -11,4 +11,4 @@ I am in a intro to computing course, not much clue about computers. I hope to le
                       
 ## Labs & Projects
 ***
-[Link Text](https://tarrantcounty9.wordpress.com/)
+Check out my site[here](https://tarrantcounty9.wordpress.com/)
