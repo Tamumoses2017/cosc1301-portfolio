@@ -10,4 +10,3 @@ I am in a intro to computing course, not much clue about computers. I hope to le
 - Feel more comfortable with technology
                       
 ## Labs & Projects
-Initital README - added about me and course goals
