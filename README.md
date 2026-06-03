@@ -10,3 +10,5 @@ I am in a intro to computing course, not much clue about computers. I hope to le
 - Feel more comfortable with technology
                       
 ## Labs & Projects
+***
+[Link Text](https://tarrantcounty9.wordpress.com/)
